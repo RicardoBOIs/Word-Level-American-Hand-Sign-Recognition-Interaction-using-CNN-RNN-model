@@ -1,0 +1,20 @@
+{
+  "raw": {
+    "video": "70261.mp4",
+    "frames": 94,
+    "missing_ratio": 0.6514972419227738,
+    "mean_confidence": 0.6847842931747437,
+    "pose_missing": 0.45567375886524825,
+    "lh_missing": 0.776595744680851,
+    "rh_missing": 0.6382978723404256
+  },
+  "processed": {
+    "video": "70261.mp4_processed",
+    "frames": 94,
+    "missing_ratio": 0.0,
+    "mean_confidence": 0.5772775411605835,
+    "pose_missing": 0.0,
+    "lh_missing": 0.0,
+    "rh_missing": 0.0
+  }
+}

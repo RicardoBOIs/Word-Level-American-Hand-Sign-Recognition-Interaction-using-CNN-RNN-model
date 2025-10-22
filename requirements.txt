@@ -1,0 +1,14 @@
+torch>=2.2
+torchvision>=0.17
+opencv-python>=4.9
+numpy>=1.26
+pillow>=10.0
+tqdm>=4.66
+scikit-learn>=1.4
+matplotlib>=3.8
+scipy>=1.11
+wandb>=0.16
+PySide6>=6.6
+fastdtw>=0.3.4
+mediapipe>=0.10.14
+requests>=2.31
